@@ -3,11 +3,11 @@
   "shop": {
     "items": {
       "no_ads": {
-        "regular": "₹299",
+        "regular": "₹250",
         "ribbon": "RECOMMENDED"
       },
       "vip_week": {
-        "regular": "₹49"
+        "regular": "₹99"
       },
       "vip_month": {
         "regular": "₹149",
@@ -15,7 +15,7 @@
         "compareWeeks": 4
       }
     },
-    "_prices": "19 Dec 2026: No-Ads Forever $3 (India ₹299), VIP Weekly $1 (₹49), VIP Monthly $2 (₹149). Starter Pack and 2× Profit Forever are no longer sold; no 70% OFF deal product now.",
+    "_prices": "22 Dec 2026: No-Ads Forever $3 (India ₹250), VIP Weekly $1 (India ₹99), VIP Monthly $2 (India ₹149), VIP as one-time passes. Starter Pack and 2× Profit Forever are no longer sold; no 70% OFF deal product now.",
     "firstDays": {
       "days": 30,
       "label": "LIMITED TIME DEAL"
