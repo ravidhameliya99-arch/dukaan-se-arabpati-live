@@ -1,5 +1,9 @@
 {
   "_help": "Online content for the shop. Prices that players pay are set in Google Play Console; 'regular' and 'deal' here are only shown in the test version. A crossed-out price is always worked out by the game from the real Google Play prices (regular product, or 4 x VIP Weekly) and cannot be set here. Sales: at most 8 days, at least 30 days apart, or the game ignores them. 'ribbon' is the red label on a card (for example change RECOMMENDED to MOST POPULAR once sales data shows it); 'badge' and 'note' are the small tags. To add a new 70% OFF offer: add its item with 'dealSku' = a Play product at 30% of the regular price.",
+  "_app": "Update screen: players whose game build (versionCode) is below app.min see an 'Update needed' pop-up once per start with Update now (opens Google Play's update screen) or Later. Works in every version from 1.0. min 70 = version 1.4 (Ravi, 26 Dec 2026: old 1.0/1.1 players cause all the freezes). Raise it only after the newer version is live on Google Play for everyone.",
+  "app": {
+    "min": 70
+  },
   "shop": {
     "items": {
       "no_ads": {
